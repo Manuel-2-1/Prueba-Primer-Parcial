@@ -47,6 +47,7 @@ h1 h2 h3 {color: #111111;}
 footer {
 	background-color: #000;
 	color: #fff;
+	padding: 30%;
 }
 
 .btn{
@@ -58,6 +59,7 @@ footer {
 .donloadapp {
 	background-color: #000;
 	border-radius: 50px;
+	
 }
 
 
